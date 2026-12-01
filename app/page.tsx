@@ -47,7 +47,7 @@ export default function WaiterLoginPage() {
             </div>
             <div className="min-w-0">
               <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#d4b896]/70">
-                HotCol Waiter
+                HostPilot Waiter
               </p>
               <h1 className="truncate text-sm font-semibold tracking-tight md:text-base">
                 Floor terminal

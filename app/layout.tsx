@@ -17,8 +17,8 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "HotCol Waiter",
-  description: "Floor ordering for HotCol Café and Restaurant waiters",
+  title: "HostPilot Waiter",
+  description: "Floor ordering for HostPilot Café and Restaurant waiters",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

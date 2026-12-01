@@ -1,4 +1,4 @@
-# HotCol Waiter
+# HostPilot Waiter
 
 Waiter portal for Café and Restaurant properties with Apex `waiterOrderingEnabled`.
 
