@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API_URL =
-  process.env.NEXT_PUBLIC_GRAPHQL_URL || "https://hotcol-waiter-backend.vercel.app/graphql";
+  process.env.NEXT_PUBLIC_GRAPHQL_URL || "https://hotcol-backend.vercel.app/graphql";
 
 const TOKEN_KEY = "hotcol_waiter_token";
 const WAITER_KEY = "hotcol_waiter_session";
@@ -101,13 +101,13 @@ export async function waiterLogin(passkey: string) {
 
 /** Refresh session (TIN + logo) for an existing token. */
 export async function fetchMe() {
-  const data = await gql<{ me: WaiterSession | null }>(
-    `query { me { ${SESSION_FIELDS} } }`,
+  const data = await gql<{ waiterMe: WaiterSession | null }>(
+    `query { waiterMe { ${SESSION_FIELDS} } }`,
   );
-  if (!data.me) throw new Error("Not authenticated");
+  if (!data.waiterMe) throw new Error("Not authenticated");
   const token = getWaiterToken();
-  if (token) persistWaiterAuth(token, data.me);
-  return data.me;
+  if (token) persistWaiterAuth(token, data.waiterMe);
+  return data.waiterMe;
 }
 
 export async function fetchMenuItems() {
@@ -138,18 +138,18 @@ export type StationIngredientStock = {
 
 export async function fetchStationIngredientStocks() {
   const data = await gql<{
-    stationIngredientStocks: StationIngredientStock[];
+    waiterStationIngredientStocks: StationIngredientStock[];
   }>(
     `query {
-      stationIngredientStocks { id station itemName amount measuredBy }
+      waiterStationIngredientStocks { id station itemName amount measuredBy }
     }`,
   );
-  return data.stationIngredientStocks || [];
+  return data.waiterStationIngredientStocks || [];
 }
 
 export async function fetchTables() {
   const data = await gql<{
-    tables: {
+    waiterTables: {
       id: number;
       tableNo: number;
       capacity: number;
@@ -158,9 +158,9 @@ export async function fetchTables() {
       ownedByMe: boolean;
     }[];
   }>(
-    `query { tables { id tableNo capacity orderCaption inUse ownedByMe } }`,
+    `query { waiterTables { id tableNo capacity orderCaption inUse ownedByMe } }`,
   );
-  return data.tables;
+  return data.waiterTables;
 }
 
 export async function fetchMyOrders() {

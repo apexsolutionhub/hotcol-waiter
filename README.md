@@ -10,15 +10,14 @@ Waiter portal for Café and Restaurant properties with Apex `waiterOrderingEnabl
    ```
    (Adds waiter `passkey` / `isActive`, tenant flags, payment-approval model.)
 
-2. Waiter API (port **4002**):
+2. Shared API from **hotcol-user/BackEnd** (port **4000**):
    ```bash
-   cd BackEnd
+   cd ../hotcol-user/BackEnd
    npm install
-   npx prisma generate
    npm run dev
    ```
 
-3. Frontend — set `NEXT_PUBLIC_GRAPHQL_URL=http://localhost:4002/graphql` in `.env.local`, then:
+3. Frontend — set `NEXT_PUBLIC_GRAPHQL_URL=http://localhost:4000/graphql` in `.env.local`, then:
    ```bash
    npm run dev
    ```

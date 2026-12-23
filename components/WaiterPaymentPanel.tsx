@@ -143,8 +143,9 @@ export function WaiterPaymentPanel({
 
   const [expanded, setExpanded] = useState<Record<number, boolean>>({});
 
-  const primaryIsBank = payMethod.toLowerCase() === "bank";
-  const primaryLabel = primaryIsBank ? "Bank" : "Cash";
+  // Bank and Telebirr are both non-cash; any remainder is paid in cash.
+  const primaryIsBank = payMethod.toLowerCase() !== "cash";
+  const primaryLabel = payMethod;
   const otherLabel = primaryIsBank ? "Cash" : "Bank";
 
   const parsedPrimary = useMemo(() => {
@@ -457,6 +458,7 @@ export function WaiterPaymentPanel({
                       <SelectContent>
                         <SelectItem value="Cash">Cash</SelectItem>
                         <SelectItem value="Bank">Bank</SelectItem>
+                        <SelectItem value="Telebirr">Telebirr</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>

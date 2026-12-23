@@ -323,7 +323,7 @@ export default function WaiterPortalPage() {
         orderIds: selectedOrderIds,
         amountPaid: amount,
         paymentMethod: payMethod,
-        withBank: payMethod.toLowerCase() === "bank",
+        withBank: payMethod.toLowerCase() !== "cash",
         tableNo: first?.tableNo,
         requestNote: payNote || undefined,
       });
