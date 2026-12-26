@@ -3,8 +3,8 @@ import axios from "axios";
 const API_URL =
   process.env.NEXT_PUBLIC_GRAPHQL_URL || "https://hotcol-backend.vercel.app/graphql";
 
-const TOKEN_KEY = "hotcol_waiter_token";
-const WAITER_KEY = "hotcol_waiter_session";
+const TOKEN_KEY = "atrio_waiter_token";
+const WAITER_KEY = "atrio_waiter_session";
 
 const SESSION_FIELDS = `id name HotelName tin displayName logoUrl phoneNumber waiterPaymentApprovalEnabled recipeStockEnforced`;
 

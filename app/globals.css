@@ -85,7 +85,7 @@
   --sidebar-ring: oklch(0.62 0.12 195);
 }
 
-/* Exact HostPilot Cashier / terminal chrome from hotcol-user */
+/* Exact Atrio Cashier / terminal chrome from hotcol-user */
 .app-chrome-header {
   position: relative;
   isolation: isolate;

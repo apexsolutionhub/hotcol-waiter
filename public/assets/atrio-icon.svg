@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Atrio icon">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="8" x2="236" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3A1730"/>
+      <stop offset="1" stop-color="#14080F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="48" y1="36" x2="208" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F3D7A1"/>
+      <stop offset="0.45" stop-color="#D4A35A"/>
+      <stop offset="1" stop-color="#B57A38"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="64%" r="46%">
+      <stop offset="0" stop-color="#F0B56A" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#C56A3A" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#C56A3A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shaft" x1="128" y1="78" x2="128" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6D7A4" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#E08A45" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <ellipse cx="128" cy="158" rx="58" ry="42" fill="url(#glow)"/>
+  <path d="M68 196 V122 C68 78 94 50 128 38 C162 50 188 78 188 122 V196" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M90 196 V130 C90 98 106 76 128 68 C150 76 166 98 166 130 V196" fill="none" stroke="#F0C888" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+  <rect x="120" y="88" width="16" height="96" rx="8" fill="url(#shaft)"/>
+  <path d="M58 210 H198" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+</svg>

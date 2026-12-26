@@ -72,7 +72,7 @@ export function ChangeWaiterPasskeyButton({
           <DialogTitle>Change your passkey</DialogTitle>
           <DialogDescription>
             Enter your current 6-digit passkey, then choose a new one. Only you
-            can update your HostPilot Waiter login.
+            can update your Atrio Waiter login.
           </DialogDescription>
         </DialogHeader>
         <div className="space-y-5">

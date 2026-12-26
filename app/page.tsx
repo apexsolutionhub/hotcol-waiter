@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
-import { KeyRound, Store } from "lucide-react";
+import { KeyRound } from "lucide-react";
 import {
   InputOTP,
   InputOTPGroup,
@@ -42,12 +42,14 @@ export default function WaiterLoginPage() {
       <div className="mx-auto flex w-full max-w-lg flex-1 flex-col justify-center p-4 md:p-6">
         <div className="overflow-hidden rounded-xl border border-border/80 bg-background shadow-lg ring-1 ring-black/5 dark:ring-white/10">
           <header className="app-chrome-header flex h-16 items-center gap-3 border-b px-5 md:px-6">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/15">
-              <Store className="h-4 w-4 text-[#d4b896]" />
-            </div>
+            <img
+              src="/assets/atrio-icon.png"
+              alt="Atrio"
+              className="h-9 w-9 rounded-xl object-cover ring-1 ring-white/15"
+            />
             <div className="min-w-0">
               <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#d4b896]/70">
-                HostPilot Waiter
+                Atrio Waiter
               </p>
               <h1 className="truncate text-sm font-semibold tracking-tight md:text-base">
                 Floor terminal

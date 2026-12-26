@@ -391,9 +391,11 @@ export default function WaiterPortalPage() {
         >
           <SidebarHeader className="h-16 shrink-0 border-b border-sidebar-border bg-sidebar-accent/25 px-4">
             <div className="flex h-full min-w-0 items-center gap-3">
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sidebar-primary text-sidebar-primary-foreground shadow-sm">
-                <Store className="h-4 w-4" />
-              </div>
+              <img
+                src="/assets/atrio-icon.png"
+                alt="Atrio"
+                className="h-9 w-9 shrink-0 rounded-xl object-cover shadow-sm"
+              />
               <div className="min-w-0 group-data-[collapsible=icon]:hidden">
                 <p className="text-[10px] font-medium uppercase tracking-wider text-sidebar-foreground/60">
                   Terminal
